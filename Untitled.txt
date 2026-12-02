@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Al Saudia Travel & Umrah Services - Worldwide Flights, Umrah Packages, Visa and Travel Insurance.">
+<title>Al Saudia Travel & Umrah Services</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #14245b;
+  --pink: #d83c78;
+  --gold: #c6a45b;
+  --light: #f8f9fc;
+  --text: #28304b;
+}
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {font-family:Poppins,sans-serif;color:var(--text)}
+a {text-decoration:none}
+.container {width:90%;max-width:1150px;margin:auto}
+
+/* HEADER */
+header {
+  background:white;
+  position:sticky;top:0;z-index:1000;
+  box-shadow:0 2px 15px #0000000d;
+}
+.nav {
+  display:flex;align-items:center;
+  justify-content:space-between;padding:16px 0;
+}
+.logo {font-size:21px;font-weight:800;color:var(--navy)}
+.logo span {color:var(--pink)}
+nav {display:flex;gap:20px}
+nav a {font-size:13px;font-weight:600;color:var(--navy)}
+nav a:hover {color:var(--pink)}
+.menu {display:none;font-size:27px;border:0;background:white;color:var(--navy)}
+
+/* BUTTON */
+.btn {
+  display:inline-block;background:var(--pink);
+  color:white;padding:13px 23px;
+  border-radius:8px;font-weight:600;
+  transition:.3s;border:0;cursor:pointer;
+}
+.btn:hover {background:var(--navy);transform:translateY(-2px)}
+
+/* HERO */
+.hero {
+  min-height:570px;
+  background:linear-gradient(90deg,#101d4bdc,#101d4b55),
+  url('https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=1800&q=85');
+  background-size:cover;background-position:center;
+  display:flex;align-items:center;color:white;
+}
+.hero-content {max-width:700px;padding:80px 0}
+.tag {color:#ffd5e5;font-size:13px;font-weight:700}
+.hero h1 {font-size:55px;line-height:1.2;margin:20px 0}
+.hero p {font-size:16px;line-height:1.8;margin-bottom:25px;color:#eee}
+
+/* GENERAL SECTIONS */
+section {padding:75px 0}
+.section-title {text-align:center;margin-bottom:40px}
+.section-title small {color:var(--pink);font-weight:700;letter-spacing:2px}
+.section-title h2 {font-size:32px;color:var(--navy);margin:10px 0}
+.section-title p {color:#777;font-size:14px}
+
+/* FLIGHT FORM */
+.flight-box {
+  background:white;padding:30px;
+  border-radius:15px;
+  box-shadow:0 8px 35px #00000012;
+  margin-top:-55px;position:relative;
+}
+.flight-box h2 {color:var(--navy);margin-bottom:20px}
+.flight-grid {
+  display:grid;grid-template-columns:repeat(4,1fr);gap:15px
+}
+.field label {display:block;font-size:12px;font-weight:600;margin-bottom:8px}
+.field input,.field select {
+  width:100%;padding:13px;border:1px solid #ddd;
+  border-radius:7px;outline:none;font-family:inherit
+}
+.field input:focus,.field select:focus {border-color:var(--pink)}
+.flight-grid button {grid-column:1/-1}
+
+/* CARDS */
+.grid {
+  display:grid;grid-template-columns:repeat(3,1fr);gap:22px
+}
+.card {
+  border:1px solid #eee;border-radius:13px;
+  overflow:hidden;background:white;
+  box-shadow:0 5px 20px #00000008;
+  transition:.3s;
+}
+.card:hover {transform:translateY(-5px)}
+.card img {width:100%;height:190px;object-fit:cover}
+.card-content {padding:20px}
+.card h3 {color:var(--navy);margin-bottom:8px}
+.card p {font-size:13px;color:#777;line-height:1.7}
+.card a {display:inline-block;color:var(--pink);font-weight:700;font-size:13px;margin-top:15px}
+
+/* AIRLINES */
+.airlines {
+ display:grid;grid-template-columns:repeat(5,1fr);gap:15px
+}
+.airline {
+ padding:25px 10px;text-align:center;
+ border:1px solid #eee;border-radius:10px;
+ color:var(--navy);font-weight:700
+}
+.airline small {display:block;color:#888;font-weight:400}
+
+/* VISA */
+.visa {background:var(--light)}
+.visa .grid {grid-template-columns:repeat(4,1fr)}
+.visa .card {padding:23px;text-align:center}
+.flag {font-size:35px}
+
+/* WHY US */
+.why {background:var(--light)}
+.why .grid {grid-template-columns:repeat(3,1fr)}
+.why .card {padding:30px;text-align:center}
+.icon {font-size:35px;color:var(--pink);margin-bottom:15px}
+
+/* CEO */
+.ceo {
+ display:grid;grid-template-columns:1fr 1.3fr;
+ gap:40px;align-items:center
+}
+.ceo img {width:100%;height:370px;object-fit:cover;border-radius:15px}
+.ceo h2 {color:var(--navy);font-size:32px;margin:10px 0}
+.ceo p {font-size:14px;color:#777;line-height:1.9;margin-bottom:12px}
+
+/* CONTACT */
+.contact {
+ background:var(--navy);color:white;text-align:center
+}
+.contact h2 {font-size:32px;margin-bottom:12px}
+.contact p {margin-bottom:25px;color:#ddd}
+.contact .btn {background:white;color:var(--pink);margin:5px}
+
+/* FOOTER */
+footer {background:#0b153b;color:white;padding:50px 0 20px}
+.footer-grid {
+ display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px
+}
+footer h3,footer h4 {margin-bottom:15px}
+footer p,footer a {font-size:13px;color:#c5cce0;line-height:2}
+footer a {display:block}
+footer a:hover {color:white}
+.copyright {
+ border-top:1px solid #ffffff22;
+ margin-top:30px;padding-top:20px;
+ text-align:center;font-size:12px;color:#aaa
+}
+
+/* WHATSAPP */
+.whatsapp {
+ position:fixed;right:22px;bottom:22px;
+ background:#25D366;color:white;
+ width:60px;height:60px;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;
+ font-size:28px;z-index:999;
+ box-shadow:0 5px 20px #25d36677
+}
+
+@media(max-width:850px) {
+ nav {
+  display:none;position:absolute;top:70px;left:0;
+  width:100%;background:white;padding:25px;
+  flex-direction:column
+ }
+ nav.active {display:flex}
+ .menu {display:block}
+ .nav-quote {display:none}
+ .flight-grid {grid-template-columns:repeat(2,1fr)}
+ .grid,.visa .grid,.why .grid {grid-template-columns:repeat(2,1fr)}
+ .airlines {grid-template-columns:repeat(3,1fr)}
+ .ceo {grid-template-columns:1fr}
+ .footer-grid {grid-template-columns:1fr 1fr}
+}
+@media(max-width:550px) {
+ .hero h1 {font-size:38px}
+ .hero {min-height:480px}
+ section {padding:55px 0}
+ .flight-grid,.grid,.visa .grid,.why .grid,
+ .airlines,.footer-grid {grid-template-columns:1fr}
+ .section-title h2 {font-size:26px}
+ .flight-box {padding:20px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container nav">
+  <a href="#" class="logo">AL <span>SAUDIA</span></a>
+
+  <nav id="navigation">
+    <a href="#home">Home</a>
+    <a href="#flights">Flights</a>
+    <a href="#umrah">Umrah Packages</a>
+    <a href="#hotels">Hotels</a>
+    <a href="#visa">Visa</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <a class="btn nav-quote" href="https://wa.me/923469338630">Get Quote</a>
+  <button class="menu" onclick="document.getElementById('navigation').classList.toggle('active')">☰</button>
+</div>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="container hero-content">
+  <div class="tag">✦ YOUR TRUSTED TRAVEL PARTNER</div>
+  <h1>Your Sacred Journey<br>Begins With Trust</h1>
+  <p>Experience comfortable Umrah packages, worldwide flight bookings, international visa assistance and travel insurance with Al Saudia Travel & Umrah Services.</p>
+  <a href="#contact" class="btn">Book Your Journey →</a>
+</div>
+</section>
+
+<!-- FLIGHT BOOKING -->
+<div class="container" id="flights">
+<div class="flight-box">
+<h2>✈ Worldwide Flight Booking</h2>
+<form id="flightForm" class="flight-grid">
+  <div class="field">
+    <label>From</label>
+    <input id="from" placeholder="Islamabad" required>
+  </div>
+  <div class="field">
+    <label>To</label>
+    <input id="to" placeholder="Jeddah" required>
+  </div>
+  <div class="field">
+    <label>Departure Date</label>
+    <input id="depart" type="date" required>
+  </div>
+  <div class="field">
+    <label>Trip Type</label>
+    <select id="trip">
+      <option>One Way</option>
+      <option>Round Trip</option>
+    </select>
+  </div>
+  <div class="field">
+    <label>Passengers</label>
+    <select id="passengers">
+      <option>1 Traveller</option>
+      <option>2 Travellers</option>
+      <option>3 Travellers</option>
+      <option>4 Travellers</option>
+      <option>5 Travellers</option>
+    </select>
+  </div>
+  <button class="btn" type="submit">Search Flights →</button>
+</form>
+</div>
+</div>
+
+<!-- AIRLINES -->
+<section>
+<div class="container">
+<div class="section-title">
+<small>WORLDWIDE FLIGHTS</small>
+<h2>Our Airline Partners</h2>
+<p>Worldwide flight booking with leading airlines.</p>
+</div>
+<div class="airlines">
+<div class="airline">Emirates<small>Dubai</small></div>
+<div class="airline">Qatar Airways<small>Doha</small></div>
+<div class="airline">Etihad Airways<small>Abu Dhabi</small></div>
+<div class="airline">Turkish Airlines<small>Istanbul</small></div>
+<div class="airline">PIA<small>Pakistan</small></div>
+</div>
+</div>
+</section>
+
+<!-- UMRAH -->
+<section id="umrah" style="background:#fafafd">
+<div class="container">
+<div class="section-title">
+<small>UMRAH & HAJJ SERVICES</small>
+<h2>Our Umrah Packages</h2>
+<p>Make your sacred journey comfortable and memorable.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1565552645632-d725f8bfc19a?auto=format&fit=crop&w=700&q=80" alt="Makkah">
+<div class="card-content">
+<h3>Economy Umrah Package</h3>
+<p>Affordable Umrah arrangements with hotel and transport options.</p>
+<a href="https://wa.me/923469338630?text=I%20need%20Economy%20Umrah%20Package">Get Details →</a>
+</div></div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Hotel">
+<div class="card-content">
+<h3>Standard Umrah Package</h3>
+<p>Comfortable accommodation and personalized travel assistance.</p>
+<a href="https://wa.me/923469338630?text=I%20need%20Standard%20Umrah%20Package">Get Details →</a>
+</div></div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Luxury hotel">
+<div class="card-content">
+<h3>VIP Umrah Package</h3>
+<p>Premium hotel and travel arrangements for your family.</p>
+<a href="https://wa.me/923469338630?text=I%20need%20VIP%20Umrah%20Package">Get Details →</a>
+</div></div>
+</div>
+</div>
+</section>
+
+<!-- HOTELS -->
+<section id="hotels">
+<div class="container">
+<div class="section-title">
+<small>ACCOMMODATION</small>
+<h2>Makkah & Madinah Hotels</h2>
+<p>Hotel options near the Holy Mosques.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=80" alt="Makkah hotel">
+<div class="card-content"><h3>Makkah Hotels</h3><p>Accommodation options near Masjid al-Haram.</p><a href="https://wa.me/923469338630?text=Makkah%20Hotel%20Details">Get Rates →</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=700&q=80" alt="Hotel room">
+<div class="card-content"><h3>Madinah Hotels</h3><p>Comfortable stays near Masjid an-Nabawi.</p><a href="https://wa.me/923469338630?text=Madinah%20Hotel%20Details">Get Rates →</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=80" alt="Luxury hotel">
+<div class="card-content"><h3>Luxury Hotels</h3><p>Premium accommodation for families and groups.</p><a href="https://wa.me/923469338630?text=Luxury%20Hotel%20Details">Get Rates →</a></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- VISA -->
+<section class="visa" id="visa">
+<div class="container">
+<div class="section-title">
+<small>VISA SERVICES</small>
+<h2>International Visa Assistance</h2>
+<p>Get guidance for your international travel visa.</p>
+</div>
+<div class="grid">
+<div class="card"><div class="flag">🇸🇦</div><h3>Saudi Arabia</h3><p>Visa Assistance</p><a href="https://wa.me/923469338630?text=Saudi%20Visa">Get Rates →</a></div>
+<div class="card"><div class="flag">🇦🇪</div><h3>UAE</h3><p>Visit Visa Assistance</p><a href="https://wa.me/923469338630?text=UAE%20Visa">Get Rates →</a></div>
+<div class="card"><div class="flag">🇹🇷</div><h3>Turkey</h3><p>Tourist Visa Assistance</p><a href="https://wa.me/923469338630?text=Turkey%20Visa">Get Rates →</a></div>
+<div class="card"><div class="flag">🇬🇧</div><h3>United Kingdom</h3><p>Visit Visa Assistance</p><a href="https://wa.me/923469338630?text=UK%20Visa">Get Rates →</a></div>
+</div>
+</div>
+</section>
+
+<!-- INSURANCE -->
+<section>
+<div class="container">
+<div class="section-title">
+<small>TRAVEL INSURANCE</small>
+<h2>Travel With Peace of Mind</h2>
+<p>Ask us about travel insurance options for your journey.</p>
+<a href="https://wa.me/923469338630?text=Travel%20Insurance%20Details" class="btn">Get Insurance Details</a>
+</div>
+</div>
+</section>
+
+<!-- WHY US -->
+<section class="why">
+<div class="container">
+<div class="section-title">
+<small>WHY CHOOSE US</small>
+<h2>Why Travel With Al Saudia?</h2>
+</div>
+<div class="grid">
+<div class="card"><div class="icon">✦</div><h3>Best Travel Options</h3><p>Suitable flight, hotel and travel arrangements.</p></div>
+<div class="card"><div class="icon">☎</div><h3>Customer Support</h3><p>Personalized assistance for your travel needs.</p></div>
+<div class="card"><div class="icon">✈</div><h3>Travel Experience</h3><p>Dedicated service for pilgrims and travelers.</p></div>
+</div>
+</div>
+</section>
+
+<!-- CEO -->
+<section id="about">
+<div class="container ceo">
+<img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=900&q=85" alt="CEO Sajjad Ali">
+<div>
+<small style="color:#d83c78;font-weight:bold">FOUNDER & CEO</small>
+<h2>Sajjad Ali</h2>
+<p><b>Al Saudia Travel & Umrah Services</b></p>
+<p>Welcome to Al Saudia Travel & Umrah Services. Our mission is to make every journey easier with dedicated customer support, worldwide flight bookings, Umrah arrangements, visa assistance and travel services.</p>
+<p>We believe in customer satisfaction, honest guidance and reliable travel solutions.</p>
+<a href="https://wa.me/923469338630" class="btn">Contact CEO →</a>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="container">
+<h2>Ready For Your Next Journey?</h2>
+<p>Contact Al Saudia Travel & Umrah Services today.</p>
+<a href="https://wa.me/923469338630" class="btn">WhatsApp Now</a>
+<a href="tel:+923469338630" class="btn">Call Now</a>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div>
+<h3>AL <span style="color:#d83c78">SAUDIA</span></h3>
+<p>Al Saudia Travel & Umrah Services. Your trusted partner for worldwide flights, Umrah packages, visa services and travel insurance.</p>
+</div>
+<div>
+<h4>Our Services</h4>
+<a href="#flights">Air Tickets</a>
+<a href="#umrah">Umrah Packages</a>
+<a href="#hotels">Hotels</a>
+<a href="#visa">Visa Services</a>
+<a href="#insurance">Travel Insurance</a>
+</div>
+<div>
+<h4>Contact Us</h4>
+<p>CEO: Sajjad Ali</p>
+<p>Phone: 0346-9338630</p>
+<a href="https://wa.me/923469338630">WhatsApp Chat</a>
+<a href="tel:+923469338630">Call Us</a>
+</div>
+</div>
+<div class="copyright">
+© 2026 Al Saudia Travel & Umrah Services. All Rights Reserved.
+</div>
+</div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp"
+href="https://wa.me/923469338630?text=Assalam-o-Alaikum%2C%20I%20need%20travel%20information."
+target="_blank"
+aria-label="Chat on WhatsApp">☏</a>
+
+<script>
+document.getElementById("flightForm").addEventListener("submit",function(e){
+ e.preventDefault();
+
+ const from=document.getElementById("from").value;
+ const to=document.getElementById("to").value;
+ const date=document.getElementById("depart").value;
+ const trip=document.getElementById("trip").value;
+ const passengers=document.getElementById("passengers").value;
+
+ const message =
+ "Assalam-o-Alaikum Al Saudia! I need a flight quotation.%0A"+
+ "From: "+encodeURIComponent(from)+"%0A"+
+ "To: "+encodeURIComponent(to)+"%0A"+
+ "Date: "+encodeURIComponent(date)+"%0A"+
+ "Trip: "+encodeURIComponent(trip)+"%0A"+
+ "Passengers: "+encodeURIComponent(passengers);
+
+ window.open("https://wa.me/923469338630?text="+message,"_blank");
+});
+</script>
+
+</body>
+</html>
